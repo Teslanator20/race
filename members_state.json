@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-14T22:00:56.945Z",
+  "updated": "2026-12-14T22:05:30.686Z",
   "left": {
     "name": "Sequoia",
     "prefix": "SEQ",
-    "online": 11,
+    "online": 10,
     "total": 146,
     "members": [
       {
@@ -22,8 +22,8 @@
         "uuid": "35f63806-4f34-4abb-99aa-ca54a5328696",
         "rank": "chief",
         "joined": "2025-01-02T15:50:20.838000Z",
-        "online": true,
-        "server": "EU2",
+        "online": false,
+        "server": null,
         "contributed": 56688200720856,
         "contributionRank": 1,
         "guildRaidsTotal": 22478
@@ -111,10 +111,10 @@
         "rank": "chief",
         "joined": "2025-08-08T22:29:03.502000Z",
         "online": true,
-        "server": "NA21",
-        "contributed": 13218541694170,
+        "server": "NA24",
+        "contributed": 13221133473283,
         "contributionRank": 15,
-        "guildRaidsTotal": 7995
+        "guildRaidsTotal": 7997
       },
       {
         "username": "JulianH06",
@@ -166,10 +166,10 @@
         "rank": "chief",
         "joined": "2026-05-05T21:40:46.605000Z",
         "online": true,
-        "server": "NA21",
-        "contributed": 9185450938624,
+        "server": "NA24",
+        "contributed": 9188042717737,
         "contributionRank": 22,
-        "guildRaidsTotal": 6748
+        "guildRaidsTotal": 6750
       },
       {
         "username": "uDck",
@@ -420,9 +420,9 @@
         "joined": "2025-06-19T22:32:03.285000Z",
         "online": false,
         "server": null,
-        "contributed": 21684142794720,
+        "contributed": 21686734573833,
         "contributionRank": 10,
-        "guildRaidsTotal": 8381
+        "guildRaidsTotal": 8383
       },
       {
         "username": "penguinloverx3",
@@ -462,8 +462,8 @@
         "uuid": "56470671-b250-46f8-9abc-e47bf50af734",
         "rank": "strategist",
         "joined": "2025-01-08T10:43:48.002000Z",
-        "online": true,
-        "server": "EU2",
+        "online": false,
+        "server": null,
         "contributed": 9437988008640,
         "contributionRank": 21,
         "guildRaidsTotal": 4204
@@ -704,8 +704,8 @@
         "uuid": "ed238225-a30c-4103-9573-7b3e77aae39d",
         "rank": "strategist",
         "joined": "2026-11-11T18:38:21.696000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "EU18",
         "contributed": 1391785383681,
         "contributionRank": 62,
         "guildRaidsTotal": 4464
@@ -727,7 +727,7 @@
         "rank": "strategist",
         "joined": "2026-09-13T11:08:25.317000Z",
         "online": true,
-        "server": "NA27",
+        "server": "NA8",
         "contributed": 1155933484398,
         "contributionRank": 65,
         "guildRaidsTotal": 516
@@ -1129,6 +1129,17 @@
         "guildRaidsTotal": 69
       },
       {
+        "username": "Auromancy",
+        "uuid": "d597eaf2-d68e-410b-870f-5f71e5ad7457",
+        "rank": "recruiter",
+        "joined": "2026-10-19T16:59:22.056000Z",
+        "online": false,
+        "server": null,
+        "contributed": 655720115589,
+        "contributionRank": 74,
+        "guildRaidsTotal": 0
+      },
+      {
         "username": "lament_X",
         "uuid": "26bc5004-d40c-4339-ab16-1ef4dfe25ba9",
         "rank": "recruiter",
@@ -1136,19 +1147,8 @@
         "online": false,
         "server": null,
         "contributed": 653128336476,
-        "contributionRank": 74,
-        "guildRaidsTotal": 263
-      },
-      {
-        "username": "Auromancy",
-        "uuid": "d597eaf2-d68e-410b-870f-5f71e5ad7457",
-        "rank": "recruiter",
-        "joined": "2026-10-19T16:59:22.056000Z",
-        "online": false,
-        "server": null,
-        "contributed": 653128336476,
         "contributionRank": 75,
-        "guildRaidsTotal": 0
+        "guildRaidsTotal": 263
       },
       {
         "username": "samirigon",
@@ -1432,7 +1432,7 @@
         "joined": "2026-12-05T21:19:19.547000Z",
         "online": true,
         "server": "NA28",
-        "contributed": 93304196517,
+        "contributed": 93304207034,
         "contributionRank": 108,
         "guildRaidsTotal": 36
       },
@@ -1617,7 +1617,7 @@
   "right": {
     "name": "Aequitas",
     "prefix": "Aeq",
-    "online": 2,
+    "online": 3,
     "total": 149,
     "members": [
       {
@@ -2571,8 +2571,8 @@
         "uuid": "64e4eeb9-5b85-4bbb-8e4c-8c789e57c6f5",
         "rank": "recruit",
         "joined": "2026-12-09T04:31:42.766000Z",
-        "online": false,
-        "server": null,
+        "online": true,
+        "server": "NA27",
         "contributed": 67386256938,
         "contributionRank": 57,
         "guildRaidsTotal": 26
